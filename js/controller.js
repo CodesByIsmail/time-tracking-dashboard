@@ -7,7 +7,7 @@ import dataJson from "./data.json";
 
 async function getData() {
   try {
-    const res = await fetch(dataJson);
+    const res = dataJson
 
     if (!res.ok) {
       const text = await res.text(); // read it as text to see what came back
