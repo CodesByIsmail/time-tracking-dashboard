@@ -3,7 +3,7 @@
 
 // // getData()
 
-import dataJson from "../data.json";
+import dataJson from "./data.json";
 
 async function getData() {
   try {
